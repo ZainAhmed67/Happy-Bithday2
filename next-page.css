@@ -1,0 +1,185 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: linear-gradient(120deg, #2c003e, #8e24aa, #ff69b4);
+  overflow: hidden;
+  font-family: 'Inter', sans-serif;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: url('https://www.transparenttextures.com/patterns/stardust.png');
+  opacity: 0.15;
+  z-index: 0;
+}
+
+.container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0; left: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: start;
+  padding-top: 60px;
+  z-index: 2;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3.2em;
+  color: #fff0f6;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 6px #00000055;
+  animation: fadeIn 2s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.cake-wrapper {
+  margin-top: 20px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+}
+
+button {
+  padding: 14px 40px;
+  font-size: 1.1em;
+  background: linear-gradient(to right, #ff4081, #f06292);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  box-shadow: 0px 5px 15px rgba(255, 64, 129, 0.4);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(to right, #c2185b, #e91e63);
+  transform: scale(1.05);
+}
+
+.cake {
+  position: relative;
+  width: 150px;
+  height: 180px;
+}
+
+.plate {
+  position: absolute;
+  bottom: 0;
+  width: 180px;
+  height: 20px;
+  background: #d1c4e9;
+  border-radius: 10px;
+  left: -15px;
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+.layer {
+  position: absolute;
+  width: 150px;
+  height: 40px;
+  border-radius: 8px;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.layer-bottom { bottom: 20px; background: #f48fb1; }
+.layer-middle { bottom: 60px; background: #ec407a; }
+.layer-top { bottom: 100px; background: #ad1457; }
+
+.icing {
+  position: absolute;
+  width: 150px;
+  height: 20px;
+  background: #fce4ec;
+  border-radius: 10px;
+  bottom: 120px;
+  z-index: 2;
+}
+
+.candle {
+  position: absolute;
+  width: 10px;
+  height: 30px;
+  background: #ff7043;
+  top: 0;
+  left: 70px;
+  z-index: 3;
+}
+
+.flame {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: gold;
+  border-radius: 50%;
+  top: -12px;
+  left: -1px;
+  animation: flicker 0.3s infinite;
+  box-shadow: 0 0 10px gold, 0 0 20px orange;
+}
+
+@keyframes flicker {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.1); opacity: 0.8; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.ribbons {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.ribbon {
+  position: absolute;
+  width: 8px;
+  height: 30px;
+  background-color: #f06292;
+  border-radius: 3px;
+  animation: drop linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes drop {
+  0% { transform: translateY(-50px) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+}
+  .footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  color: rgb(249, 7, 7);
+  text-align: center;
+  padding: 10px 0;
+  font-size: 0.95em;
+  font-weight: 500;
+  font-family: 'Great Vibes', cursive;
+  z-index: 999;
+  backdrop-filter: blur(8px);
+
+}
+
+.footer .name {
+  color: #ffcdd2;
+  font-weight: bold;
+  text-shadow: 0 0 5px #f8bbd0;
+}

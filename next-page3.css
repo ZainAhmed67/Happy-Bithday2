@@ -1,0 +1,174 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: linear-gradient(120deg, #2c003e, #8e24aa, #ff69b4);
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+  color: white;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: url('https://www.transparenttextures.com/patterns/stardust.png');
+  opacity: 0.2;
+  z-index: 0;
+}
+
+.container {
+  z-index: 2;
+  max-width: 500px;
+  width: 90%;
+  padding: 25px 20px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 6px #00000055;
+}
+
+.hint {
+  font-style: italic;
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1em;
+  outline: none;
+  margin-bottom: 15px;
+  width: 100%;
+  max-width: 300px;
+  text-align: center;
+}
+
+button {
+  padding: 12px 30px;
+  font-size: 1em;
+  background: linear-gradient(45deg, #ff4081, #f06292);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(45deg, #c2185b, #e91e63);
+}
+
+.surprise-content {
+  display: none;
+  margin-top: 20px;
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 12px;
+  animation: fadeIn 2s ease;
+  color: #fff;
+}
+
+.surprise-content img {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.video-box {
+  width: 100%;
+  /* margin-top: 30px; */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.video-box video {
+  width: 100%;
+  height: 15%;
+  display: block;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  color: rgb(249, 7, 7);
+  text-align: center;
+  padding: 10px 0;
+  font-size: 0.95em;
+  font-weight: 500;
+  font-family: 'Great Vibes', cursive;
+  z-index: 999;
+  backdrop-filter: blur(8px);
+}
+
+.footer .name {
+  color: #ffcdd2;
+  font-weight: bold;
+  text-shadow: 0 0 5px #f8bbd0;
+}
+
+/* 📱 Responsive for mobile */
+@media (max-width: 500px) {
+  h1 {
+    font-size: 2em;
+  }
+
+  .container {
+    padding: 20px 15px;
+  }
+
+  input {
+    font-size: 0.95em;
+  }
+
+  button {
+    font-size: 0.95em;
+    padding: 10px 25px;
+  }
+
+  .surprise-content {
+    font-size: 0.95em;
+  }
+}
+.next-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 28px;
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  color: white;
+  font-weight: 600;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 1em;
+  box-shadow: 0 4px 12px rgba(0, 114, 255, 0.4);
+  transition: all 0.3s ease;
+}
+
+.next-btn:hover {
+  background: linear-gradient(45deg, #0072ff, #00c6ff);
+  transform: scale(1.05);
+}
